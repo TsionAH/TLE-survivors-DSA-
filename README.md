@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0867-transpose-matrix) |
+| [0875-koko-eating-bananas](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0912-sort-an-array) |
 | [0976-largest-perimeter-triangle](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0976-largest-perimeter-triangle) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/TsionAH/TLE-survivors-DSA-/tree/master/0875-koko-eating-bananas) |
 ## Bit Manipulation
 |  |
 | ------- |
