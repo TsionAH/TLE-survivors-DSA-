@@ -7,7 +7,7 @@ class Solution:
             mid = left + (right - left)//2
             count = 0
             for i in piles:
-                count += math.ceil(i/mid)# (i + mid -1)//2
+                count += (i + (mid -1))//mid 
             if count <= h:
                 res = mid
                 right = mid - 1
